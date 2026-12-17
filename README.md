@@ -4,6 +4,8 @@ A Home Assistant custom integration that logs in to a Technicolor router (includ
 
 It is based on the purpose of [`shaiu/technicolor`](https://github.com/shaiu/technicolor) but updated for current Home Assistant releases and adds new-device announcements.
 
+This is a personal project. The code is public on GitHub, but it is not submitted to the default Home Assistant Marketplace / HACS catalogue; install it manually or as a custom repository.
+
 ## Features
 
 - Polls the router every 30 seconds using a `DataUpdateCoordinator`.
