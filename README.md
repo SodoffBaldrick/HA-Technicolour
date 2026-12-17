@@ -92,6 +92,10 @@ The integration depends on [`pytechnicolor==1.1.12`](https://pypi.org/project/py
 
 The minimum Home Assistant version is 2026.12, which removed the deprecated `async_forward_entry_setup` API that caused the original integration's setup error.
 
+## Versioning
+
+The version in `custom_components/technicolor/manifest.json` matches the GitHub release tag (`v1.0.1`). Pushing a new `v*` tag runs the release workflow and creates a full GitHub release, which lets the Home Assistant Marketplace show version numbers instead of a commit hash.
+
 ## Licence
 
 MIT. This project is not affiliated with Technicolor or the original integration's author.
