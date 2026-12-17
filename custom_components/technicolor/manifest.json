@@ -1,0 +1,13 @@
+{
+  "domain": "technicolor",
+  "name": "Technicolor",
+  "codeowners": ["@SodoffBaldrick"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/SodoffBaldrick/HA-Technicolour",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/SodoffBaldrick/HA-Technicolour/issues",
+  "requirements": ["pytechnicolor==1.1.12"],
+  "version": "1.0.0"
+}
